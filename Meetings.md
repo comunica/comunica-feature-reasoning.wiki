@@ -1,24 +1,29 @@
-## Notes for meeting 17/1/2022
-
-Couple dataset with status
+﻿Couple dataset with status
 Need to have some kind of locking mechanism in the wrapper perhaps?
 ^^ May need a special actor here for quad pattern resolving
+
+
 
 
 Let user specify a ‘union source’ - “I want to enable reasoning over this source”
 Keep developers in mind as well
 
 
+
+
 Something like the sources array vs. the source value?
 
+
 Add validation to rules
-Invoke the comunica logger
-May want some more structured way of representing your logs: May want to create a specific logging mechanism for reasoning
+1. Invoke the comunica logger
+2. May want some more structured way of representing your logs: May want to create a specific logging mechanism for reasoning
 Create an issue for this ^^
 Locations:
 1 - In the wrapped reasoning dataset
 2 - Return it in the action output of the bus
 3 - Have some kind of validator bus
+
+
 
 
 Comunica 2.0
@@ -29,8 +34,8 @@ rdf-test-suite
 N3 community group has defined a test suite
 Ping for npm
 
+
 ~ 3 weeks time
 
+
 Same time monday fortnight
-
-
