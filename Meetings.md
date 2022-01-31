@@ -35,7 +35,16 @@ N3 community group has defined a test suite
 Ping for npm
 
 
-~ 3 weeks time
 
 
-Same time monday fortnight
+Reasoning over subsets of linked data:
+
+Want to reason over parts of the data 'relevant' entity - set of rules etc. What metadata can we take advantage of to do this
+1) Heuristically
+
+
+Use shape trees (which can be used to store and retrieve data)
+
+
+Look at the caching mechanism in https://github.com/comunica/comunica/blob/master/packages/actor-rdf-resolve-quad-pattern-hypermedia/lib/ActorRdfResolveQuadPatternHypermedia.ts 
+Possible issue with cache size
