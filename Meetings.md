@@ -48,3 +48,7 @@ Use shape trees (which can be used to store and retrieve data)
 
 Look at the caching mechanism in https://github.com/comunica/comunica/blob/master/packages/actor-rdf-resolve-quad-pattern-hypermedia/lib/ActorRdfResolveQuadPatternHypermedia.ts 
 Possible issue with cache size
+
+have a general bus-rule-resolve
+
+Possibly enable collection based on various states of optimizations / formats / rule types
