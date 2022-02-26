@@ -1,4 +1,7 @@
-﻿Couple dataset with status
+﻿To enable reasoning groups possibly add a 'context selection' mediator
+
+
+Couple dataset with status
 Need to have some kind of locking mechanism in the wrapper perhaps?
 ^^ May need a special actor here for quad pattern resolving
 
